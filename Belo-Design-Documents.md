@@ -1,6 +1,6 @@
 Welcome to the belo wiki!
 
-# Belo Proposal
+# Belo Design Documents
 
 [Belo Heroku] (link doesn't work yet)
 
