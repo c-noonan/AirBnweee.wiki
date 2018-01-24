@@ -7,6 +7,6 @@ Welcome to the belo wiki!
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
 + [Routes](routes)
-+ [Sample state](sample-state)
++ [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
