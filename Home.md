@@ -1,4 +1,4 @@
-Welcome to the belo wiki!
+Welcome to the AirBnWeee wiki!
 
 # AirBnWeee Design Documents
 
