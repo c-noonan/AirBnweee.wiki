@@ -1,8 +1,8 @@
-Welcome to the AirBnWeee wiki!
+Welcome to the AirBnweee wiki!
 
-# AirBnWeee Design Documents
+# AirBnweee Design Documents
 
-[AirBnWeee Heroku] (link doesn't work yet)
+[AirBnweee Heroku] (link doesn't work yet)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
