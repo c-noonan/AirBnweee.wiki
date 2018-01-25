@@ -37,7 +37,7 @@
       },
       errors: {
         login: ["Incorrect username/password combination"],
-        bookingForm: ["Booking dates cannot be blank"],
+        bookingForm: {["Booking dates cannot be blank"], ["Booking is already taken!]}
       },
       session: {
         id: 57,
