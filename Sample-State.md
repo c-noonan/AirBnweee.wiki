@@ -24,7 +24,7 @@
           }
           17: {
             user_id: 2,
-            username: "this place was terrible",
+            body: "this place was terrible",
             rating: 1 star,
           }
         },
