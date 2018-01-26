@@ -1,14 +1,14 @@
 ## Frontend Routes
 * /(mainpage)
-*/signup
-*/login
-*/:userId
-*/spots
-*/spot/:spotId
-*/spot/:spotId/reviews
-*/spot/:spotId/reviews/new
-*/spot/:spotId/booking
-*/spot/:spotId/booking/new
+* /signup
+* /login
+* /:userId
+* /spots
+* /spot/:spotId
+* /spot/:spotId/reviews
+* /spot/:spotId/reviews/new
+* /spot/:spotId/booking
+* /spot/:spotId/booking/new
 
 ## Backend Routes
 ### Users
