@@ -1,14 +1,12 @@
 ## Frontend Routes
-`/(mainpage)`  
-`/signup`  
-`/login`  
-`/:userId`  
-`/spots`  
-`/spot/:spotId`  
-`/spot/:spotId/reviews`  
-`/spot/:spotId/reviews/new`  
-`/spot/:spotId/booking`  
-`/spot/:spotId/booking/new`  
+`/(mainpage)` - homepage  
+`/signup` - popup to sign up  
+`/login` - popup to login  
+`/:userId` - user main page  
+`/spots` - page showing all spots after search  
+`/spot/:spotId` - single show page for spot  
+`/spot/:spotId/reviews/new` - render dropdown to write new review if logged in  
+`/spot/:spotId/booking/new` - component to book a spot  
 
 ## Backend Routes
 ### Users
