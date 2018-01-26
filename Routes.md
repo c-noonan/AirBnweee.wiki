@@ -12,7 +12,7 @@
 
 ## Backend Routes
 ### Users
-GET /api/user/:id - user mainpage
+`GET /api/user/:id - user mainpage`
 POST /api/users - user signup
 
 ### Session
