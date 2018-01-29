@@ -3,11 +3,13 @@
         users: {
           { id: 2,
             password_digest: y8q49iuglbgerivf89gpuqiblj34greavy8h9puibqj3g4reavy98houbigjq3egr7iuablvhj,
-            email: @katie.com
+            email: @katie.com,
+            session_token: 43yt778gue78rgeugruei
           },
           { id: 94,
             password_digest: y8q49iuglbgerivf89gpuqiblj34greavy8h9puibqj3g4reavy98houbigjq3egr7iuablvhj,
-            email: @nathan.com
+            email: @nathan.com,
+            session_token: 43yt778gue78rgeugruei
           }
         },
         reviews: {
