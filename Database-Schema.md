@@ -1,4 +1,4 @@
-| Users |
+| Users | Data Type | Details
 | --- | --- | --- |
 | ID | t.integer | not null, primary key |
 | username | t.string | not null, unique: true, indexed |
