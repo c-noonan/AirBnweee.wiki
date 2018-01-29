@@ -1,37 +1,36 @@
     {
       entities: {
         users: {
-          2: {
-            booking_id: { 3, 4, 8, 13, ... }
-            review_id: { 11, 13, 67, 98, ... }
-            host_id: { 6, 14 }
+          { id: 2,
             password_digest: y8q49iuglbgerivf89gpuqiblj34greavy8h9puibqj3g4reavy98houbigjq3egr7iuablvhj,
             email: @katie.com
           },
-          94: {
-            booking_id: { 184 }
-            review_id: { 1993, 18736 }
-            host_id: { }
+          { id: 94,
             password_digest: y8q49iuglbgerivf89gpuqiblj34greavy8h9puibqj3g4reavy98houbigjq3egr7iuablvhj,
             email: @nathan.com
           }
         },
         reviews: {
-          9: {
+          { id: 3,
             user_id: 11,
+            spot_id: 4
             body: "this place was great!",
             rating: 4 stars
           }
-          17: {
+          { id: 17,
             user_id: 2,
+            spot_id: 8
             body: "this place was terrible",
             rating: 1 star,
           }
         },
          spots: {
            user_id: 2,
-           review_id: { 2, 7, 14 }
-           booking_id: { 4, 876, 1983, ... }
+        }
+         bookings: {
+           user_id: 2,
+           spot_id: 5
+           dates: 12302018, 12312018
         }
        }
       },
