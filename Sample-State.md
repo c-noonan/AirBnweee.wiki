@@ -46,7 +46,6 @@
             dates: '01/02/18' - '03/14/18'
           }
         }
-       }
       },
       errors: {
         login: ["Incorrect username/password combination"],
