@@ -23,7 +23,7 @@
 * Home Container
    - Pictures
    - Description
-      +List Items
+      + List Items
    - Heart Icon
 
 ### Spots
