@@ -7,9 +7,6 @@
       + Search Bar
       + Description
       + Explore Options
-   - Footer
-      + Search Bars
-      + Lists
 
 ### Session Form
 * SessionFormContainer
