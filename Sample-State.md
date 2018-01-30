@@ -3,11 +3,13 @@
         users: {
           2: {
             email: katie@email.com,
-            image_url: /app/assets/images/profile/image.png
+            reviews: { 1, 6, 13 }
+            bookings: { 3, 7, 15, 90, 250 }
           },
          94: {
             email: nathan@email.com,
-            image_url: /app/assets/images/profile/image.png
+            reviews: { 1, 6, 13 }
+            bookings: { 3, 7, 15, 90, 250 }
           }
         },
         reviews: {
