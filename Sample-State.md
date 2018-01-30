@@ -41,7 +41,7 @@
             rating: 1 star,
             reviews: { }
             bookings: { 63 }
-            image_url: /app/assets/images/spot/image.png
+            image_url: { /app/assets/images/spot/image.png }
           }
         }
          bookings: {
