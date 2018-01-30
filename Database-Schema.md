@@ -1,7 +1,7 @@
 | Users | Data Type | Details
 | --- | --- | --- |
 | ID | t.integer | not null, primary key |
-| email | t.string | not null, unique: true, indexed|
+| username | t.string | not null, unique: true, indexed|
 | image_url | t.string | not null |
 | password_digest| t.string | not null |
 | session_token| t.string | not null, unique: true, indexed |
