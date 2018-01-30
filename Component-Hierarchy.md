@@ -4,8 +4,9 @@
       + Logo
       + Links
    - MainPage
-      + Search Bar
+      + Title
       + Description
+      + Search Bar
       + Explore Options
 
 ### Session Form
@@ -20,7 +21,7 @@
    - Pricing
 * NavBar
    - Items List
-* Home Container
+* Spots Container
    - Pictures
    - Description
       + List Items
