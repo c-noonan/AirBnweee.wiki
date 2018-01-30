@@ -27,11 +27,15 @@
             user_id: 11,
             body: "this place was great!",
             rating: 4 stars
+            reviews: { 1, 6, 13 }
+            bookings: { 3, 7, 15, 90, 250 }
           }
         910: {
             user_id: 2,
             body: "this place was terrible",
             rating: 1 star,
+            reviews: { }
+            bookings: { 63 }
           }
         }
          bookings: {
