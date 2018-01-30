@@ -33,13 +33,6 @@
    - Picture
    - Description
    - Icon Bar
-* Booking Container
-   - Dates
-   - Guest
-   - Price Breakdown
-   - Button to Book
-
-### Reviews(Profile?)
 * Reviews Container
    - Star Values
    - Review Item
@@ -47,3 +40,10 @@
       + Picture
       + Description
       + Date
+* Booking Container
+   - Dates
+   - Guest
+   - Price Breakdown
+   - Button to Book
+
+### Bonus(Profile?)
