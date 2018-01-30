@@ -46,4 +46,4 @@
    - Price Breakdown
    - Button to Book
 
-### Bonus(Profile?)
+### Bonus (Profile?)
