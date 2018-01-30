@@ -1,1 +1,1 @@
-![](spot_index.png)
+![Session/Signup Page](https://i.imgur.com/FE4LLYo.png)
