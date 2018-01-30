@@ -5,7 +5,7 @@
 ![Session/Signup Page](https://i.imgur.com/FE4LLYo.png)
 
 # Spot Index Page
-![Spot Index Page](https://i.imgur.com/mvJMB0u.png)
+![Spot Index Page](https://i.imgur.com/8AAB2MO.png)
 
 # Spot Show Page
-![Spot Show Page](https://i.imgur.com/8AAB2MO.png)
+![Spot Show Page](https://i.imgur.com/f60hyfJ.png)
