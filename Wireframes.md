@@ -8,4 +8,4 @@
 ![Spot Index Page](https://i.imgur.com/mvJMB0u.png)
 
 # Spot Show Page
-![Spot Show Page](https://i.imgur.com/LTrfLgF.png)
+![Spot Show Page](https://i.imgur.com/f60hyfJ.png)
