@@ -9,40 +9,40 @@
       + Explore Options
 
 ### Session Form
-* SessionFormContainer
+* Session Form Container
    - Links
-   - SessionForm
-      + LoginForm
+   - Session Form
+      + Login Form
       + Button
 
 ### Spots Search
-* MapContainer
+* Map Container
    - Pricing
 * NavBar
-   - ListItems
-* HomeContainer
-   - PicturesItem
+   - Items List
+* Home Container
+   - Pictures
    - Description
-      +ListItems
-   - HeartIcon
+      +List Items
+   - Heart Icon
 
 ### Spots
-* PictureCarosel
+* Picture Carosel
 * Description
-   - TitleItem
-   - PictureItem
-   - DescriptionItem
-   - IconBar
-* BookingContainer
-   - DatesItem
-   - GuestItem
-   - PriceBreakdownItem
+   - Title
+   - Picture
+   - Description
+   - Icon Bar
+* Booking Container
+   - Dates
+   - Guest
+   - Price Breakdown
    - Button to Book
 
 ### Reviews(Profile?)
-* ReviewsContainer
-   - StarValues
-   - ReviewItem
+* Reviews Container
+   - Star Values
+   - Review Item
       + Username
       + Picture
       + Description
