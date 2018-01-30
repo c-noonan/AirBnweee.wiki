@@ -2,12 +2,12 @@
       entities: {
         users: {
           2: {
-            email: katie@email.com,
+            username: katie,
             reviews: { 1, 6, 13 }
             bookings: { 3, 7, 15, 90, 250 }
           },
          94: {
-            email: nathan@email.com,
+            username: nathan,
             reviews: { 1, 6, 13 }
             bookings: { 3, 7, 15, 90, 250 }
           }
@@ -63,6 +63,6 @@
       },
       session: {
         id: 57,
-        email: @nathan.com,
+        username: nathan,
       }
     }
