@@ -2,7 +2,7 @@
 | --- | --- | --- |
 | ID | t.integer | not null, primary key |
 | email | t.string | not null, unique: true, indexed|
-| profile image | t.string | not null |
+| image_url | t.string | not null |
 | password_digest| t.string | not null |
 | session_token| t.string | not null, unique: true, indexed |
 | created_at| t.datetime | not null |
@@ -11,7 +11,10 @@
 | Spots | Data Type | Details
 | --- | --- | --- |
 | ID | t.integer | not null, primary key |
-| user_id | t.integer| not null, indexed |
+| owner_id | t.integer| not null, indexed |
+| image_url | t.string| not null |
+| lat | t.integer| not null, indexed, unique: true |
+| long | t.integer| not null, indexed, unique: true |
 | description | t.textarea | not null |
 | created_at| t.datetime | not null |
 | updated_at| t.datetime | not null |
@@ -19,7 +22,7 @@
 | Reviews | Data Type | Details
 | --- | --- | --- |
 | ID | t.integer | not null, primary key |
-| user_id | t.integer | not null, indexed |
+| author_id | t.integer | not null, indexed |
 | title | t.string | not null|
 | body | t.textarea | not null |
 | spot_id | t.integer | not null, indexed |
