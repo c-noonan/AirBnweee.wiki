@@ -1,25 +1,21 @@
     {
       entities: {
         users: {
-          { id: 2,
-            password_digest: y8q49iuglbgerivf89gpuqiblj34greavy8h9puibqj3g4reavy98houbigjq3egr7iuablvhj,
-            email: @katie.com,
-            session_token: 43yt778gue78rgeugruei
+          2: {
+            email: katie@email.com,
           },
-          { id: 94,
-            password_digest: y8q49iuglbgerivf89gpuqiblj34greavy8h9puibqj3g4reavy98houbigjq3egr7iuablvhj,
-            email: @nathan.com,
-            session_token: 43yt778gue78rgeugruei
+         94: {
+            email: nathan@email.com,
           }
         },
         reviews: {
-          { id: 3,
+          3: {
             user_id: 11,
             spot_id: 4
             body: "this place was great!",
             rating: 4 stars
           }
-          { id: 17,
+         17: {
             user_id: 2,
             spot_id: 8
             body: "this place was terrible",
@@ -27,12 +23,28 @@
           }
         },
          spots: {
-           user_id: 2,
+         63: {
+            user_id: 11,
+            body: "this place was great!",
+            rating: 4 stars
+          }
+        910: {
+            user_id: 2,
+            body: "this place was terrible",
+            rating: 1 star,
+          }
         }
          bookings: {
-           user_id: 2,
-           spot_id: 5
-           dates: 12302018, 12312018
+         11: {
+            user_id: 11,
+            spot_id: 4
+            dates: '12/26/18' - '12/31/18'
+          }
+         2: {
+            user_id: 2,
+            spot_id: 8
+            dates: '01/02/18' - '03/14/18'
+          }
         }
        }
       },
