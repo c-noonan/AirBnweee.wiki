@@ -2,7 +2,6 @@
 `/(mainpage)` - homepage  
 `/signup` - popup to sign up  
 `/login` - popup to login  
-`/` - user main page  
 `/spots` - page showing all spots after search  
 `/spot/:spotId` - single show page for spot  
 
