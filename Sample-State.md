@@ -3,13 +3,13 @@
         users: {
           2: {
             username: katie,
-            reviews: { 1, 6, 13 }
-            bookings: { 3, 7, 15, 90, 250 }
+            reviews: [ 1, 6, 13 ]
+            bookings: [ 3, 7, 15, 90, 250 ]
           },
          94: {
             username: nathan,
-            reviews: { 1, 6, 13 }
-            bookings: { 3, 7, 15, 90, 250 }
+            reviews: [ 1, 6, 13 ]
+            bookings: [ 3, 7, 15, 90, 250 ]
           }
         },
         reviews: {
@@ -31,17 +31,17 @@
             user_id: 11,
             body: "this place was great!",
             rating: 4 stars
-            reviews: { 1, 6, 13 }
-            bookings: { 3, 7, 15, 90, 250 }
-            image_url: { /app/assets/images/spot/image1.png, /app/assets/images/spot/image1.png }
+            reviews: [ 1, 6, 13 ]
+            bookings: [ 3, 7, 15, 90, 250 ]
+            image_url: [ /app/assets/images/spot/image1.png, /app/assets/images/spot/image1.png ]
           }
         910: {
             user_id: 2,
             body: "this place was terrible",
             rating: 1 star,
-            reviews: { }
-            bookings: { 63 }
-            image_url: { /app/assets/images/spot/image.png }
+            reviews: [ ]
+            bookings: [ 63 ]
+            image_url: [ /app/assets/images/spot/image.png ]
           }
         }
          bookings: {
