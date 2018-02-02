@@ -15,9 +15,7 @@
 `DELETE /api/session` - logout  
 
 ### Spots
-`GET /api/spots/:id` - spot show page  
-`POST /api/spots` - create new spot if current user  
-`DELETE /api/spots/:id` - delete spot  
+`GET /api/spots/:id` - spot show page   
 
 ### Bookings
 `GET /api/bookings` - gets booking for current user  
