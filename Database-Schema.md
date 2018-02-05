@@ -13,9 +13,13 @@
 | ID | t.integer | not null, primary key |
 | owner_id | t.integer| not null, indexed |
 | image_url | t.string| not null |
-| lat | t.integer| not null, indexed, unique: true |
-| long | t.integer| not null, indexed, unique: true |
+| lat | t.float| not null, indexed, unique: true |
+| long | t.float| not null, indexed, unique: true |
 | description | t.textarea | not null |
+| guests | t.integer | not null |
+| bedrooms | t.integer | not null |
+| bathrooms | t.integer | not null |
+| price | t.integer | not null |
 | created_at| t.datetime | not null |
 | updated_at| t.datetime | not null |
 
