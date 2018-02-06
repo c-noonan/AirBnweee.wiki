@@ -15,7 +15,7 @@
 | image_url | t.string| not null |
 | lat | t.float| not null, indexed, unique: true |
 | long | t.float| not null, indexed, unique: true |
-| description | t.textarea | not null |
+| description | t.text | not null |
 | guests | t.integer | not null |
 | bedrooms | t.integer | not null |
 | bathrooms | t.integer | not null |
@@ -28,7 +28,7 @@
 | ID | t.integer | not null, primary key |
 | author_id | t.integer | not null, indexed |
 | title | t.string | not null|
-| body | t.textarea | not null |
+| body | t.text | not null |
 | spot_id | t.integer | not null, indexed |
 | rating | t.integer |
 | created_at| t.datetime | not null |
