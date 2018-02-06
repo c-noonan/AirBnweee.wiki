@@ -27,7 +27,6 @@
 | --- | --- | --- |
 | ID | t.integer | not null, primary key |
 | author_id | t.integer | not null, indexed |
-| title | t.string | not null|
 | body | t.text | not null |
 | spot_id | t.integer | not null, indexed |
 | rating | t.integer |
