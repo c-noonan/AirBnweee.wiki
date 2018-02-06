@@ -16,14 +16,14 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-6. Bookings
-* Users can book spots for specific dates that don't collide with already booked dates
+6. Reviews
+* Users can leave reviews; reviews can have comments, ratings, and dates
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-7. Reviews
-* Users can leave reviews; reviews can have comments, ratings, and dates
+7. Bookings
+* Users can book spots for specific dates that don't collide with already booked dates
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
