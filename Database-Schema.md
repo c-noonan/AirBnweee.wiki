@@ -38,6 +38,7 @@
 | ID | t.integer | not null, primary key |
 | user_id | t.integer | not null, indexed |
 | spot_id | t.integer | not null, indexed|
+| guests | t.integer | not null |
 | start_date | t.date | not null |
 | end_date | t.date | not null |
 | created_at| t.datetime | not null |
